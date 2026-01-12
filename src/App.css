@@ -1,0 +1,595 @@
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:
+        system-ui,
+        -apple-system,
+        sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fafafa;
+}
+
+.App {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation */
+.main-nav {
+    background-color: #fff;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    justify-content: flex-end;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #333;
+    padding: 0.5rem 1rem;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #666;
+}
+
+/* Main Content */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    flex: 1;
+}
+
+/* Home Page */
+.hero {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.about-me h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.cards-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.card {
+    background: #fff;
+    padding: 1.5rem 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    margin-bottom: 1rem;
+    color: #444;
+}
+
+.card p {
+    color: #555;
+}
+
+.card ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    color: #555;
+}
+
+.card li {
+    position: relative;
+    padding-left: 1rem;
+}
+
+.card li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #888;
+}
+
+/* Artworks Page */
+.artworks-page header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.artworks-page header h1 {
+    margin-bottom: 0.5rem;
+    font-size: 2.5rem;
+}
+
+.artworks-page header p {
+    color: #666;
+}
+
+.artworks-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+@media (min-width: 1200px) {
+    .artworks-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .artworks-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.artwork-panel {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.artwork-panel:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.artwork-panel .image-placeholder {
+    width: 100%;
+    height: 280px;
+    background-color: #e8e8e8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    font-size: 1.1rem;
+    overflow: hidden;
+}
+
+.artwork-panel .artwork-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.artwork-panel .artwork-info {
+    padding: 1.25rem 1.5rem;
+    border-top: 1px solid #f0f0f0;
+}
+
+.artwork-panel h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.artwork-panel .artwork-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.artwork-panel .medium {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.artwork-panel .interaction-hint {
+    font-size: 0.8rem;
+    color: #aaa;
+    font-style: italic;
+}
+
+/* Single Artwork Page */
+.artwork-detail-page {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.artwork-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.reset-button {
+    padding: 0.5rem 1rem;
+    background: #333;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.15s ease;
+}
+
+.reset-button:hover {
+    background: #555;
+}
+
+.artwork-detail .image-container {
+    width: 100%;
+    min-height: 400px;
+    background-color: #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+}
+
+.artwork-detail h1 {
+    margin-bottom: 1rem;
+}
+
+.artwork-detail .details {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.back-link {
+    display: inline-block;
+    color: #666;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    color: #333;
+}
+
+/* Interactive Artwork Shared Styles */
+.interactive-artwork {
+    margin-bottom: 2rem;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.interaction-instruction {
+    text-align: center;
+    padding: 0.75rem;
+    background: #f5f5f5;
+    color: #666;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+/* Charcoal Artwork */
+.charcoal-canvas-container {
+    position: relative;
+    width: 100%;
+    height: 450px;
+}
+
+.charcoal-artwork .working-canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    background: #f5f0e8;
+}
+
+/* Oil Painting Artwork */
+.oil-painting-container {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.painting-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.painting-layer.base-layer {
+    z-index: 1;
+}
+
+.painting-layer.blur-layer {
+    z-index: 2;
+    pointer-events: none;
+}
+
+.painting-layer.texture-layer {
+    z-index: 3;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    opacity: 0.08;
+    pointer-events: none;
+}
+
+.painting-placeholder {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 4;
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 1.5rem;
+    font-style: italic;
+    pointer-events: none;
+}
+
+/* Layered Digital Artwork */
+.layered-digital-artwork .layers-container {
+    width: 100%;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0a0a0a;
+    cursor: pointer;
+}
+
+.layers-wrapper {
+    position: relative;
+    width: 85%;
+    height: 85%;
+    transform-style: preserve-3d;
+}
+
+.artwork-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.artwork-layer svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.layer-label {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.8rem;
+}
+
+/* Hobbies Page */
+.hobbies-page header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.hobbies-layout {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 2rem;
+    min-height: 500px;
+}
+
+@media (max-width: 768px) {
+    .hobbies-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Hobby Sidebar */
+.hobby-sidebar {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 1rem 0;
+    height: fit-content;
+}
+
+.hobby-sidebar h2 {
+    font-size: 1rem;
+    color: #666;
+    padding: 0 1rem 0.75rem;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid #eee;
+}
+
+.hobby-list {
+    list-style: none;
+}
+
+.hobby-list-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.hobby-list-item:hover {
+    background-color: #f5f5f5;
+}
+
+.hobby-list-item.active {
+    background-color: #f0f0f0;
+    border-left: 3px solid #333;
+}
+
+.hobby-icon {
+    width: 24px;
+    height: 24px;
+    background-color: #e0e0e0;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    color: #666;
+}
+
+.hobby-list-item span {
+    font-size: 0.95rem;
+}
+
+/* Hobby Content Area */
+.hobby-content {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+}
+
+.hobby-content h2 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.hobby-content .placeholder {
+    color: #888;
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.activity-item {
+    background: #f8f8f8;
+    padding: 1rem;
+    border-radius: 6px;
+    border-left: 3px solid #ddd;
+}
+
+.activity-item .date {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 0.5rem;
+}
+
+/* Admin Toggle Button */
+.admin-toggle {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    transition: background-color 0.15s ease;
+}
+
+.admin-toggle:hover {
+    background: #555;
+}
+
+/* Admin Modal */
+.admin-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.admin-modal {
+    background: #fff;
+    border-radius: 12px;
+    padding: 2rem;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.admin-modal h2 {
+    margin-bottom: 1.5rem;
+}
+
+.admin-modal input,
+.admin-modal textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.admin-modal textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.admin-modal-buttons {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: flex-end;
+}
+
+.admin-modal button {
+    padding: 0.6rem 1.25rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.admin-modal button[type="submit"] {
+    background: #333;
+    color: #fff;
+}
+
+.admin-modal button[type="button"] {
+    background: #e0e0e0;
+    color: #333;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    color: #666;
+}
