@@ -1,0 +1,25 @@
+<svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+    <!-- Sky gradient -->
+    <defs>
+        <linearGradient id="skyGradThumb" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#f4d03f" />
+            <stop offset="15%" stop-color="#e88a3c" />
+            <stop offset="35%" stop-color="#d4697a" />
+            <stop offset="55%" stop-color="#5d6baf" />
+            <stop offset="100%" stop-color="#2a4a6c" />
+        </linearGradient>
+    </defs>
+    <rect width="300" height="200" fill="url(#skyGradThumb)" />
+    <!-- Sun glow -->
+    <ellipse cx="150" cy="50" rx="60" ry="30" fill="#fff0b0" opacity="0.6" />
+    <ellipse cx="150" cy="50" rx="30" ry="15" fill="#fff8d0" opacity="0.8" />
+    <!-- Ocean -->
+    <rect x="0" y="110" width="300" height="90" fill="#1a3a5c" />
+    <!-- Sun reflection on water -->
+    <ellipse cx="150" cy="130" rx="40" ry="10" fill="#ffcc66" opacity="0.4" />
+    <ellipse cx="150" cy="150" rx="25" ry="6" fill="#ff9944" opacity="0.3" />
+    <!-- Wave hints -->
+    <path d="M0 125 Q30 120 60 125 T120 125 T180 125 T240 125 T300 125" stroke="#2a5a7c" stroke-width="2" fill="none" opacity="0.5" />
+    <path d="M0 145 Q40 140 80 145 T160 145 T240 145 T300 145" stroke="#15405c" stroke-width="2" fill="none" opacity="0.4" />
+</svg>
+

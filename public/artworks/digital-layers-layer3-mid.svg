@@ -1,0 +1,21 @@
+<svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+    <!-- Layer 3: Mid-ground buildings - transparent background -->
+    <rect x="0" y="140" width="60" height="60" fill="#2a2a4a" />
+    <rect x="70" y="125" width="55" height="75" fill="#252545" />
+    <rect x="140" y="135" width="70" height="65" fill="#2a2a4a" />
+    <rect x="230" y="130" width="70" height="70" fill="#252545" />
+    <!-- Windows -->
+    <rect x="15" y="150" width="6" height="8" fill="#ffdd77" opacity="0.7" />
+    <rect x="30" y="160" width="6" height="8" fill="#77ddff" opacity="0.6" />
+    <rect x="40" y="150" width="6" height="8" fill="#ffcc66" opacity="0.5" />
+    <rect x="85" y="135" width="6" height="8" fill="#ffcc66" opacity="0.7" />
+    <rect x="100" y="145" width="6" height="8" fill="#ffdd77" opacity="0.6" />
+    <rect x="85" y="155" width="6" height="8" fill="#88ddff" opacity="0.5" />
+    <rect x="155" y="145" width="6" height="8" fill="#88ddff" opacity="0.7" />
+    <rect x="175" y="155" width="6" height="8" fill="#ffcc66" opacity="0.6" />
+    <rect x="190" y="145" width="6" height="8" fill="#ffdd77" opacity="0.5" />
+    <rect x="245" y="140" width="6" height="8" fill="#ffdd77" opacity="0.7" />
+    <rect x="265" y="150" width="6" height="8" fill="#77ddff" opacity="0.6" />
+    <rect x="280" y="140" width="6" height="8" fill="#ffcc66" opacity="0.5" />
+</svg>
+

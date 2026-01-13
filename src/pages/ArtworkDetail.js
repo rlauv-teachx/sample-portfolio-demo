@@ -1,46 +1,9 @@
 import { useParams, Link } from "react-router-dom";
-import { useState, useCallback } from "react";
 import artworks from "../data/artworks";
-import CharcoalArtwork from "../components/artworks/CharcoalArtwork";
-import OilPaintingArtwork from "../components/artworks/OilPaintingArtwork";
-import LayeredDigitalArtwork from "../components/artworks/LayeredDigitalArtwork";
 
 function ArtworkDetail() {
     const { id } = useParams();
     const artwork = artworks.find((a) => a.id === id);
-    const [resetFn, setResetFn] = useState(null);
-
-    const handleResetRef = useCallback((fn) => {
-        setResetFn(() => fn);
-    }, []);
-
-    const handleReset = () => {
-        if (resetFn) {
-            resetFn();
-        }
-    };
-
-    const renderInteractiveArtwork = () => {
-        switch (artwork.interactionType) {
-            case "smear":
-                return <CharcoalArtwork onReset={handleResetRef} />;
-            case "blur":
-                return <OilPaintingArtwork onReset={handleResetRef} />;
-            case "layers3d":
-                return (
-                    <LayeredDigitalArtwork
-                        layers={artwork.layers}
-                        onReset={handleResetRef}
-                    />
-                );
-            default:
-                return (
-                    <div className="image-container">
-                        [Artwork Image Placeholder]
-                    </div>
-                );
-        }
-    };
 
     if (!artwork) {
         return (
@@ -59,16 +22,19 @@ function ArtworkDetail() {
                 <Link to="/artworks" className="back-link">
                     &larr; Back to Artworks
                 </Link>
-                <button className="reset-button" onClick={handleReset}>
-                    Reset Artwork
-                </button>
             </div>
 
             <article
                 className="artwork-detail"
                 data-medium={artwork.medium.toLowerCase()}
             >
-                {renderInteractiveArtwork()}
+                <div className="image-container">
+                    <img 
+                        src={`/artworks/${artwork.id}.png`} 
+                        alt={artwork.title}
+                        className="artwork-image"
+                    />
+                </div>
 
                 <h1>{artwork.title}</h1>
 

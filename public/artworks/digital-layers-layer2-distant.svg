@@ -1,0 +1,14 @@
+<svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+    <!-- Layer 2: Distant buildings (back) - transparent background -->
+    <rect x="10" y="100" width="30" height="100" fill="#1a1a35" />
+    <rect x="50" y="120" width="40" height="80" fill="#16162d" />
+    <rect x="100" y="90" width="50" height="110" fill="#1a1a35" />
+    <rect x="160" y="110" width="35" height="90" fill="#16162d" />
+    <rect x="210" y="85" width="45" height="115" fill="#1a1a35" />
+    <rect x="265" y="105" width="35" height="95" fill="#16162d" />
+    <!-- Tiny distant windows -->
+    <rect x="20" y="110" width="3" height="4" fill="#ffcc66" opacity="0.2" />
+    <rect x="115" y="100" width="3" height="4" fill="#77ddff" opacity="0.2" />
+    <rect x="225" y="95" width="3" height="4" fill="#ffcc66" opacity="0.2" />
+</svg>
+

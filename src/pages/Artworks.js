@@ -6,7 +6,7 @@ function Artworks() {
         <main className="artworks-page">
             <header>
                 <h1>My Artworks</h1>
-                <p>Click on any artwork to view and interact with the piece</p>
+                <p>Click on any artwork to view details</p>
             </header>
 
             <section className="artworks-grid">
@@ -16,7 +16,6 @@ function Artworks() {
                         id={artwork.id}
                         title={artwork.title}
                         medium={artwork.medium}
-                        interactionType={artwork.interactionType}
                     />
                 ))}
             </section>

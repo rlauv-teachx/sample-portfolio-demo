@@ -1,0 +1,17 @@
+<svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+    <!-- Layer 4: Street and light poles - transparent background -->
+    <rect x="0" y="185" width="300" height="15" fill="#12122a" />
+    <!-- Light poles -->
+    <rect x="78" y="160" width="4" height="40" fill="#2a2a3a" />
+    <rect x="218" y="160" width="4" height="40" fill="#2a2a3a" />
+    <!-- Light glow halos -->
+    <circle cx="80" cy="160" r="12" fill="#ffdd66" opacity="0.15" />
+    <circle cx="220" cy="160" r="12" fill="#ffdd66" opacity="0.15" />
+    <!-- Street lights -->
+    <circle cx="80" cy="160" r="5" fill="#ffdd66" opacity="0.9" />
+    <circle cx="220" cy="160" r="5" fill="#ffdd66" opacity="0.9" />
+    <!-- Light reflection on street -->
+    <ellipse cx="80" cy="192" rx="20" ry="5" fill="#ffdd66" opacity="0.1" />
+    <ellipse cx="220" cy="192" rx="20" ry="5" fill="#ffdd66" opacity="0.1" />
+</svg>
+
