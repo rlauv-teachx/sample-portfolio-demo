@@ -24,8 +24,15 @@ const artworks = [
         medium: "Digital",
         year: "2024",
         description:
-            "A layered digital composition exploring urban architecture and human presence. Created in Procreate with 12 distinct layers.",
+            "A layered digital composition exploring urban architecture and human presence. Created in Procreate with 5 distinct layers.",
         imagePlaceholder: "Digital Composition",
+        layers: [
+            { id: "layer1-sky", name: "Sky", depth: 0 },
+            { id: "layer2-distant", name: "Distant Buildings", depth: 1 },
+            { id: "layer3-mid", name: "Mid Ground", depth: 2 },
+            { id: "layer4-street", name: "Street Level", depth: 3 },
+            { id: "layer5-figures", name: "Figures", depth: 4 },
+        ],
     },
 ];
 
